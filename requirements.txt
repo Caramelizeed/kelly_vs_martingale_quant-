@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.11        # optional: for KDE smoothing in plots
+jupyter>=1.0       # optional: for notebooks/analysis.ipynb
+ipykernel>=6.0     # optional: Jupyter kernel

@@ -120,7 +120,7 @@ The simulator auto-generates:
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/kelly-martingale-sim
+git clone https://github.com/Caramelizeed/kelly-martingale-sim
 cd kelly-martingale-sim
 pip install -r requirements.txt
 ```
